@@ -25,15 +25,16 @@ The homepage introduces Yash first. The interactive orbit visual represents his 
 ## Run
 Open `index.html` in a modern browser. No build tools or dependencies are needed. Google Fonts load online; fallback fonts are included.
 
-## Before publishing
-- Add GitHub and LinkedIn URLs if desired.
-- Add a professional photo if desired.
-- Add verified technology stacks, screenshots and repository/demo links for PhishGuard and College Placement Support Portal.
-- Verify academic dates and course details.
-- Keep Vyom and V-Drive labelled as concepts/design work until implemented.
+## Publishing notes
+- GitHub Pages serves this repository at the portfolio URL.
+- A downloadable ATS-friendly PDF resume is included as `Yash_Shukla_Resume.pdf`.
+- AI/ML training and Imarticus internship certificates are linked from their respective sections.
+- Project cards distinguish VYOM work in development, the V-Drive concept, and academic projects. Project-specific repository and demo links have not been provided.
+- Internship task and software details are not claimed because they have not been confirmed.
+- Semester V details and NIIT course provider were updated from information supplied by Yash.
 
 ## Accuracy
-- CGPA 8.86 is shown through Semester IV, not as a final degree result.
-- Python is marked Beginner and Java Basic.
+- Semester V result is 491/550 (89.27%), SGPA 9.27/10; the cumulative 8.94/10 is explicitly marked as an estimate.
+- Python is marked basic and Java/OOP concepts good, as stated by Yash.
 - Vyom and V-Drive are labelled as design/concept work.
 - No unsupported awards, job experience or project features have been invented.
