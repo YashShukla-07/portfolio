@@ -19,7 +19,20 @@ function setPrinciple(i){let p=principles[i];$$('.principle').forEach((b,j)=>b.c
 $$('.principle').forEach(b=>b.addEventListener('click',()=>setPrinciple(+b.dataset.index)));
 $$('.filter').forEach(f=>f.addEventListener('click',()=>{$$('.filter').forEach(x=>x.classList.remove('active'));f.classList.add('active');$$('.work-card').forEach(c=>c.classList.toggle('hidden',f.dataset.filter!=='all'&&c.dataset.category!==f.dataset.filter))}));
 const data={
-vyom:['VYOM AI OS & VYOM BRAIN','AI SYSTEMS · ARCHITECTURE PROJECT','Objective: explore a mostly offline AI system for low-spec devices. My role: originated the concept and designed the interface and layered system architecture. Design: task routing, specialist models and on-demand loading to manage memory. AI tools generated implementation code. Outcome: the OS platform is complete; the AI brain is still in development. Initial evaluation figures previously reported by me: 50 tokens/second and 41/45 accuracy; these are early results, not independently validated claims.','No project-specific repository or live demo link has been provided yet.'],
+vyom:['VYOM AIOS & VYOM BRAIN','AI SYSTEMS · ARCHITECTURE PROJECT',[
+'PROJECT OBJECTIVE',
+'Explore a mostly offline, voice-driven AI system for macOS that can turn a plain-language goal into a reviewed plan and carry out supported tasks on lower-spec hardware.',
+'TECHNOLOGIES USED',
+'Java 21, JavaFX, Ollama for local model inference, SQLite for persistent knowledge, and Python voice sidecars. Optional cloud model providers can be configured.',
+'YOUR ROLE',
+'I originated the VYOM concept and designed its product direction, interface, and layered system architecture. AI tools generated much of the implementation code; I guided and iterated on the design and behavior.',
+'IMPLEMENTATION PROCESS',
+'A user enters a goal → the planner proposes tool steps → the plan is validated → the approval Gate pauses on actions that need consent → tools execute → the plan and step outcomes are saved in a run journal → Vyom returns the result.',
+'FEATURES',
+'JavaFX orb interface; typed and voice-driven requests; local-first model routing with optional cloud providers; modular tools; inline approval for gated actions; persistent knowledge stores; and inspectable run plans and logs.',
+'FINAL OUTPUT',
+'A macOS AI-agent application prototype exploring the broader VYOM AIOS idea. It is not a standalone replacement operating system; the wider AIOS and Vyom Brain vision remains in development.'
+].join('\n\n'),'The GitHub repository is private, and no public live demo is available yet.'],
 vdrive:['V-Drive','HARDWARE + SOFTWARE · PRODUCT CONCEPT','V-Drive is a universal dual-mode USB concept. One physical storage device is intended to operate in one user-selected mode at a time: storage-backed virtual-memory extension, or persistent storage. A management layer would coordinate operating-system configuration and safe mode transitions.','Status: Concept / research. USB-backed swap is not physical RAM; performance depends on the device, interface, workload and operating system.'],
 phishguard:['PhishGuard','CYBERSECURITY · ACADEMIC TEAM PROJECT','Objective: help users identify and learn about phishing attempts. My contribution: originated the project idea and worked with teammates; implementation code was AI-generated, and the team presented the project. Technologies: Java, JavaFX and SQLite. Features: URL, message and image/QR scanning, risk explanations, scan history, scam reports and awareness learning. Outcome: a desktop application presented by the team.','No project-specific repository or live demo link has been provided yet.'],
 portal:['College Placement Support Portal (AiAD)','WEB APPLICATION · ACADEMIC PROJECT','Objective: make college placement information and key workflows accessible in one portal. My work: created a multi-page portal and used AI tools to support visual design. Technologies: HTML and CSS. Features: company information, recruitment schedules, student registration and college information. Outcome: a multi-page academic portal project.','No project-specific repository or live demo link has been provided yet.']
