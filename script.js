@@ -25,7 +25,7 @@ vyom:['VYOM AIOS & VYOM BRAIN','AI SYSTEMS · ARCHITECTURE PROJECT',[
 'TECHNOLOGIES USED',
 'Java 21, JavaFX, Ollama for local model inference, SQLite for persistent knowledge, and Python voice sidecars. Optional cloud model providers can be configured.',
 'YOUR ROLE',
-'I originated the VYOM concept and designed its product direction, interface, and layered system architecture. AI tools generated much of the implementation code; I guided and iterated on the design and behavior.',
+'This is my solo project. I originated the VYOM concept and designed its product direction, interface, and layered system architecture. AI tools generated much of the implementation code; no human teammates contributed.',
 'IMPLEMENTATION PROCESS',
 'A user enters a goal → the planner proposes tool steps → the plan is validated → the approval Gate pauses on actions that need consent → tools execute → the plan and step outcomes are saved in a run journal → Vyom returns the result.',
 'FEATURES',
@@ -33,7 +33,20 @@ vyom:['VYOM AIOS & VYOM BRAIN','AI SYSTEMS · ARCHITECTURE PROJECT',[
 'FINAL OUTPUT',
 'A macOS AI-agent application prototype exploring the broader VYOM AIOS idea. It is not a standalone replacement operating system; the wider AIOS and Vyom Brain vision remains in development.'
 ].join('\n\n'),'The GitHub repository is private, and no public live demo is available yet.'],
-vdrive:['V-Drive','HARDWARE + SOFTWARE · PRODUCT CONCEPT','V-Drive is a universal dual-mode USB concept. One physical storage device is intended to operate in one user-selected mode at a time: storage-backed virtual-memory extension, or persistent storage. A management layer would coordinate operating-system configuration and safe mode transitions.','Status: Concept / research. USB-backed swap is not physical RAM; performance depends on the device, interface, workload and operating system.'],
+vdrive:['V-Drive','HARDWARE + SOFTWARE · SOLO CONCEPT PROJECT',[
+'PROJECT OBJECTIVE',
+'Explore a USB device concept that can be configured for either persistent file storage or storage-backed virtual-memory use.',
+'TECHNOLOGIES USED',
+'Concept and system-architecture work. No hardware, software stack, or working prototype has been completed.',
+'YOUR ROLE',
+'This is my solo concept project. I developed the idea with AI assistance for exploring requirements and trade-offs; no human teammates contributed.',
+'IMPLEMENTATION PROCESS',
+'I separated the design into two user-selected modes and considered the operating-system coordination and safe transitions each mode would need.',
+'FEATURES',
+'Planned modes: persistent storage or storage-backed virtual-memory extension. USB storage is not physical RAM, and performance would depend on the device, interface, workload, and operating system.',
+'FINAL OUTPUT',
+'A concept and architecture exploration only. The device and operating-system integration are not implemented.'
+].join('\n\n'),'Status: Concept / research; no working product or live demo.'],
 phishguard:['PhishGuard','CYBERSECURITY · SOLO ACADEMIC PROJECT',[
 'PROJECT OBJECTIVE',
 'Help users recognize common phishing and social-engineering warning signs by checking suspicious URLs, messages, images, and QR codes, then explain the signals and suggest safer next steps.',
@@ -48,7 +61,20 @@ phishguard:['PhishGuard','CYBERSECURITY · SOLO ACADEMIC PROJECT',[
 'FINAL OUTPUT',
 'A JavaFX desktop cybersecurity-awareness prototype and companion Chrome extension. It performs analysis locally and does not use cloud analysis. The local SQLite database is not encrypted at rest. This is an educational prototype, not a guarantee that a site or message is safe.'
 ].join('\n\n'),'Source code is available in the repository. There is no hosted web demo; run the desktop app and load the companion extension locally.'],
-portal:['College Placement Support Portal (AiAD)','WEB APPLICATION · SOLO ACADEMIC PROJECT','Objective: make college placement information and key workflows accessible in one portal. My role: built the multi-page academic project with AI-assisted visual design. Technologies: HTML and CSS. Features: company information, recruitment schedules, student registration and college information. Final output: a multi-page placement-support portal.','No public project repository or live demo link has been provided yet.']
+portal:['College Placement Support Portal (AiAD)','WEB APPLICATION · SOLO ACADEMIC PROJECT',[
+'PROJECT OBJECTIVE',
+'Bring college placement information and student-facing recruitment details together in one multi-page portal.',
+'TECHNOLOGIES USED',
+'HTML and CSS, with AI assistance for visual design.',
+'YOUR ROLE',
+'This is my solo academic project. I created the portal and used AI tools to help with visual design; no human teammates contributed.',
+'IMPLEMENTATION PROCESS',
+'I organized the portal around placement information and student tasks, then created separate pages for the main content areas.',
+'FEATURES',
+'Company information, recruitment schedules, student registration, and college information.',
+'FINAL OUTPUT',
+'A multi-page academic web portal project. No public repository or live demo is available yet.'
+].join('\n\n'),'Solo academic project with AI-assisted visual design.']
 };
 const modal=$('#modal');$$('[data-project]').forEach(b=>b.addEventListener('click',()=>{let p=data[b.dataset.project];$('#modalLabel').textContent=p[1];$('#modalTitle').textContent=p[0];$('#modalBody').textContent=p[2];$('#modalNote').textContent=p[3];$('#modalLink').hidden=b.dataset.project!=='phishguard';modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}));
 function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow=''}$$('[data-close]').forEach(x=>x.addEventListener('click',closeModal));addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
