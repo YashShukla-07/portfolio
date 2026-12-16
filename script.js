@@ -19,20 +19,9 @@ function setPrinciple(i){let p=principles[i];$$('.principle').forEach((b,j)=>b.c
 $$('.principle').forEach(b=>b.addEventListener('click',()=>setPrinciple(+b.dataset.index)));
 $$('.filter').forEach(f=>f.addEventListener('click',()=>{$$('.filter').forEach(x=>x.classList.remove('active'));f.classList.add('active');$$('.work-card').forEach(c=>c.classList.toggle('hidden',f.dataset.filter!=='all'&&c.dataset.category!==f.dataset.filter))}));
 const data={
-vyomaios:['VYOM AIOS & Vyom Brain','SYSTEM DESIGN · CONCEPT IN DEVELOPMENT',[
-'PROJECT OBJECTIVE',
-'Develop a broader system-design vision for an AI operating environment and its Brain layer. This is separate from the earlier Vyom agent prototype published in the Ultron repository.',
-'TECHNOLOGIES USED',
-'This entry describes a system concept and architecture work; no implementation technology stack is being claimed for a completed AIOS product.',
-'YOUR ROLE',
-'This is my solo system-design project. I originated the VYOM AIOS direction and am developing its system architecture. AI tools support my exploration and implementation work; no human teammates contributed.',
-'IMPLEMENTATION PROCESS',
-'The system architecture and requirements are still being developed. The earlier Ultron prototype is a separate project and is not the implementation of this AIOS vision.',
-'FEATURES',
-'The AI operating environment and Brain layer are design goals, not completed product features. Specific components and behaviours remain in development.',
-'FINAL OUTPUT',
-'An evolving system-design vision. There is no completed VYOM AIOS product or live demo yet.'
-].join('\n\n'),'This is the broader VYOM AIOS / Vyom Brain design work. It is separate from the earlier Vyom prototype in the Ultron repository; no implementation repo or live demo is available for this concept.'],
+vyomaios:['VYOM AIOS & Brain','AI OPERATING SYSTEM · IN DEVELOPMENT',
+'VYOM AIOS is my independent project to create an AI operating system with an integrated Brain layer. It is a new project, separate from the earlier Vyom prototype in the Ultron repository. I’m developing it solo with AI assistance.',
+'This overview intentionally stays high-level. Design documents, blueprints, and implementation details are private.'],
 vyom:['Vyom Prototype (Ultron)','EARLIER VYOM PROJECT · ULTRON PROTOTYPE',[
 'PROJECT OBJECTIVE',
 'Explore an earlier, mostly offline voice-driven macOS agent prototype. This is a separate project from my broader VYOM AIOS and Vyom Brain design work.',
