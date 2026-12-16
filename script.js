@@ -19,20 +19,20 @@ function setPrinciple(i){let p=principles[i];$$('.principle').forEach((b,j)=>b.c
 $$('.principle').forEach(b=>b.addEventListener('click',()=>setPrinciple(+b.dataset.index)));
 $$('.filter').forEach(f=>f.addEventListener('click',()=>{$$('.filter').forEach(x=>x.classList.remove('active'));f.classList.add('active');$$('.work-card').forEach(c=>c.classList.toggle('hidden',f.dataset.filter!=='all'&&c.dataset.category!==f.dataset.filter))}));
 const data={
-vyom:['VYOM AIOS & VYOM BRAIN','AI SYSTEMS · ARCHITECTURE PROJECT',[
+vyom:['Vyom Prototype (Ultron)','VYOM AIOS · EARLY EXPERIMENT',[
 'PROJECT OBJECTIVE',
-'Explore a mostly offline, voice-driven AI system for macOS that can turn a plain-language goal into a reviewed plan and carry out supported tasks on lower-spec hardware.',
+'Explore an early, mostly offline voice-driven macOS agent prototype and test some system ideas that informed my separate VYOM AIOS vision.',
 'TECHNOLOGIES USED',
 'Java 21, JavaFX, Ollama for local model inference, SQLite for persistent knowledge, and Python voice sidecars. Optional cloud model providers can be configured.',
 'YOUR ROLE',
-'This is my solo project. I originated the VYOM concept and designed its product direction, interface, and layered system architecture. AI tools generated much of the implementation code; no human teammates contributed.',
+'This is my solo prototype. I developed the original Vyom direction and designed this prototype’s interface and layered architecture. AI tools generated much of the implementation code; no human teammates contributed.',
 'IMPLEMENTATION PROCESS',
-'A user enters a goal → the planner proposes tool steps → the plan is validated → the approval Gate pauses on actions that need consent → tools execute → the plan and step outcomes are saved in a run journal → Vyom returns the result.',
+'A user enters a goal → the planner proposes tool steps → the plan is validated → the approval Gate pauses on actions that need consent → tools execute → the plan and step outcomes are saved in a run journal → the prototype returns the result.',
 'FEATURES',
 'JavaFX orb interface; typed and voice-driven requests; local-first model routing with optional cloud providers; modular tools; inline approval for gated actions; persistent knowledge stores; and inspectable run plans and logs.',
 'FINAL OUTPUT',
-'A macOS AI-agent application prototype exploring the broader VYOM AIOS idea. It is not a standalone replacement operating system; the wider AIOS and Vyom Brain vision remains in development.'
-].join('\n\n'),'The linked Ultron repository is an early prototype/experiment for VYOM. The wider AIOS/Brain vision remains in development; no live demo is available yet.'],
+'An early macOS software prototype published in the Ultron repository. This prototype is separate from VYOM AIOS and Vyom Brain, which are broader system concepts still in development.'
+].join('\n\n'),'Ultron is the early prototype/experiment. VYOM AIOS and Vyom Brain are separate, broader concepts still in development; no live demo is available.'],
 vdrive:['V-Drive','HARDWARE + SOFTWARE · SOLO CONCEPT PROJECT',[
 'PROJECT OBJECTIVE',
 'Explore a USB device concept that can be configured for either persistent file storage or storage-backed virtual-memory use.',
