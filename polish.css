@@ -58,6 +58,7 @@ nav a:not(.contact-link):hover:after,nav a.active:after{right:0}
 .modal article{max-height:calc(100vh - 40px);overflow-y:auto}
 .modal article>p{white-space:pre-line}
 .modal aside>a{display:block;margin-top:8px;color:var(--accent);font-weight:700}
+.modal aside>a[hidden]{display:none}
 @keyframes polish-enter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
 @keyframes status-pulse{0%,100%{box-shadow:0 0 0 4px #69dfc116}50%{box-shadow:0 0 0 8px #69dfc108}}
 @keyframes core-breathe{0%,100%{transform:scale(1);box-shadow:0 0 45px #9baaff18,inset 0 0 25px #9baaff12}50%{transform:scale(1.035);box-shadow:0 0 65px #9baaff35,inset 0 0 30px #9baaff20}}
