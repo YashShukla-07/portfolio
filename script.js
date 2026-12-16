@@ -19,20 +19,34 @@ function setPrinciple(i){let p=principles[i];$$('.principle').forEach((b,j)=>b.c
 $$('.principle').forEach(b=>b.addEventListener('click',()=>setPrinciple(+b.dataset.index)));
 $$('.filter').forEach(f=>f.addEventListener('click',()=>{$$('.filter').forEach(x=>x.classList.remove('active'));f.classList.add('active');$$('.work-card').forEach(c=>c.classList.toggle('hidden',f.dataset.filter!=='all'&&c.dataset.category!==f.dataset.filter))}));
 const data={
-vyom:['Vyom Prototype (Ultron)','VYOM AIOS · EARLY EXPERIMENT',[
+vyomaios:['VYOM AIOS & Vyom Brain','SYSTEM DESIGN · CONCEPT IN DEVELOPMENT',[
 'PROJECT OBJECTIVE',
-'Explore an early, mostly offline voice-driven macOS agent prototype and test some system ideas that informed my separate VYOM AIOS vision.',
+'Develop a broader system-design vision for an AI operating environment and its Brain layer. This is separate from the earlier Vyom agent prototype published in the Ultron repository.',
+'TECHNOLOGIES USED',
+'This entry describes a system concept and architecture work; no implementation technology stack is being claimed for a completed AIOS product.',
+'YOUR ROLE',
+'This is my solo system-design project. I originated the VYOM AIOS direction and am developing its system architecture. AI tools support my exploration and implementation work; no human teammates contributed.',
+'IMPLEMENTATION PROCESS',
+'The system architecture and requirements are still being developed. The earlier Ultron prototype is a separate project and is not the implementation of this AIOS vision.',
+'FEATURES',
+'The AI operating environment and Brain layer are design goals, not completed product features. Specific components and behaviours remain in development.',
+'FINAL OUTPUT',
+'An evolving system-design vision. There is no completed VYOM AIOS product or live demo yet.'
+].join('\n\n'),'This is the broader VYOM AIOS / Vyom Brain design work. It is separate from the earlier Vyom prototype in the Ultron repository; no implementation repo or live demo is available for this concept.'],
+vyom:['Vyom Prototype (Ultron)','EARLIER VYOM PROJECT · ULTRON PROTOTYPE',[
+'PROJECT OBJECTIVE',
+'Explore an earlier, mostly offline voice-driven macOS agent prototype. This is a separate project from my broader VYOM AIOS and Vyom Brain design work.',
 'TECHNOLOGIES USED',
 'Java 21, JavaFX, Ollama for local model inference, SQLite for persistent knowledge, and Python voice sidecars. Optional cloud model providers can be configured.',
 'YOUR ROLE',
-'This is my solo prototype. I developed the original Vyom direction and designed this prototype’s interface and layered architecture. AI tools generated much of the implementation code; no human teammates contributed.',
+'This is my solo prototype project. I designed its product direction, interface and layered architecture. AI tools generated much of the implementation code; no human teammates contributed.',
 'IMPLEMENTATION PROCESS',
 'A user enters a goal → the planner proposes tool steps → the plan is validated → the approval Gate pauses on actions that need consent → tools execute → the plan and step outcomes are saved in a run journal → the prototype returns the result.',
 'FEATURES',
 'JavaFX orb interface; typed and voice-driven requests; local-first model routing with optional cloud providers; modular tools; inline approval for gated actions; persistent knowledge stores; and inspectable run plans and logs.',
 'FINAL OUTPUT',
-'An early macOS software prototype published in the Ultron repository. This prototype is separate from VYOM AIOS and Vyom Brain, which are broader system concepts still in development.'
-].join('\n\n'),'Ultron is the early prototype/experiment. VYOM AIOS and Vyom Brain are separate, broader concepts still in development; no live demo is available.'],
+'An early macOS software prototype published in the Ultron repository. It is not the VYOM AIOS or Vyom Brain design project.'
+].join('\n\n'),'This is the earlier Vyom prototype in the Ultron repository. The broader VYOM AIOS and Vyom Brain design work is a separate, ongoing project.'],
 vdrive:['V-Drive','HARDWARE + SOFTWARE · SOLO CONCEPT PROJECT',[
 'PROJECT OBJECTIVE',
 'Explore a USB device concept that can be configured for either persistent file storage or storage-backed virtual-memory use.',
@@ -76,7 +90,7 @@ portal:['College Placement Support Portal (AiAD)','WEB APPLICATION · SOLO ACADE
 'A responsive, multi-page front-end prototype demonstrating a college placement portal. The registration form has no connected backend, so it does not store or submit applications. Some institution and placement details are sample content.'
 ].join('\n\n'),'Academic front-end project. No public repository or live demo is available yet.']
 };
-const modal=$('#modal');$$('[data-project]').forEach(b=>b.addEventListener('click',()=>{let p=data[b.dataset.project],link=$('#modalLink');$('#modalLabel').textContent=p[1];$('#modalTitle').textContent=p[0];$('#modalBody').textContent=p[2];$('#modalNote').textContent=p[3];link.hidden=!['phishguard','vyom'].includes(b.dataset.project);link.href=b.dataset.project==='vyom'?'https://github.com/YashShukla-07/ultron':'https://github.com/YashShukla-07/PhishGuard';link.textContent=b.dataset.project==='vyom'?'View Ultron prototype source on GitHub ↗':'View source on GitHub ↗';modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}));
+const modal=$('#modal');$$('[data-project]').forEach(b=>b.addEventListener('click',()=>{let p=data[b.dataset.project],link=$('#modalLink');$('#modalLabel').textContent=p[1];$('#modalTitle').textContent=p[0];$('#modalBody').textContent=p[2];$('#modalNote').textContent=p[3];link.hidden=!['phishguard','vyom'].includes(b.dataset.project);link.href=b.dataset.project==='vyom'?'https://github.com/YashShukla-07/ultron':b.dataset.project==='phishguard'?'https://github.com/YashShukla-07/PhishGuard':'#';link.textContent=b.dataset.project==='vyom'?'View Ultron prototype source on GitHub ↗':'View source on GitHub ↗';modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}));
 function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow=''}$$('[data-close]').forEach(x=>x.addEventListener('click',closeModal));addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 const orbit=$('#orbit');if(matchMedia('(pointer:fine)').matches){orbit.addEventListener('pointermove',e=>{let r=orbit.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;orbit.style.transform=`rotateY(${x*5}deg) rotateX(${-y*5}deg)`});orbit.addEventListener('pointerleave',()=>orbit.style.transform='')}
 const canvas=$('#network'),ctx=canvas.getContext('2d');let pts=[],raf;function resize(){let d=Math.min(devicePixelRatio||1,2);canvas.width=innerWidth*d;canvas.height=innerHeight*d;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';ctx.setTransform(d,0,0,d,0,0);pts=Array.from({length:Math.min(60,Math.floor(innerWidth/22))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,vx:(Math.random()-.5)*.2,vy:(Math.random()-.5)*.2}))}
