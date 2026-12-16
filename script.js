@@ -20,8 +20,8 @@ $$('.principle').forEach(b=>b.addEventListener('click',()=>setPrinciple(+b.datas
 $$('.filter').forEach(f=>f.addEventListener('click',()=>{$$('.filter').forEach(x=>x.classList.remove('active'));f.classList.add('active');$$('.work-card').forEach(c=>c.classList.toggle('hidden',f.dataset.filter!=='all'&&c.dataset.category!==f.dataset.filter))}));
 const data={
 vyomaios:['VYOM AIOS & Brain','AI OPERATING SYSTEM · IN DEVELOPMENT',
-'VYOM AIOS is my independent project to create an AI operating system with an integrated Brain layer. It is a new project, separate from the earlier Vyom prototype in the Ultron repository. I’m developing it solo with AI assistance.',
-'This overview intentionally stays high-level. Design documents, blueprints, and implementation details are private.'],
+'Objective: create an AI operating system that helps turn a user’s stated goals into completed work. VYOM’s Brain belongs to this same project. It is separate from the earlier Vyom prototype in the Ultron repository. I’m developing it solo with AI assistance.',
+'This overview intentionally stays high-level. Detailed designs, blueprints, and implementation information remain private.'],
 vyom:['Vyom Prototype (Ultron)','EARLIER VYOM PROJECT · ULTRON PROTOTYPE',[
 'PROJECT OBJECTIVE',
 'Explore an earlier, mostly offline voice-driven macOS agent prototype. This is a separate project from my broader VYOM AIOS and Vyom Brain design work.',
