@@ -63,18 +63,18 @@ phishguard:['PhishGuard','CYBERSECURITY · SOLO ACADEMIC PROJECT',[
 ].join('\n\n'),'Source code is available in the repository. There is no hosted web demo; run the desktop app and load the companion extension locally.'],
 portal:['College Placement Support Portal (AiAD)','WEB APPLICATION · SOLO ACADEMIC PROJECT',[
 'PROJECT OBJECTIVE',
-'Bring college placement information and student-facing recruitment details together in one multi-page portal.',
+'Present placement-cell information in one student-facing website, with separate pages for college information, recruiters, drive schedules, registration, and contact details.',
 'TECHNOLOGIES USED',
-'HTML and CSS, with AI assistance for visual design.',
+'HTML5 and CSS3, including semantic page elements, native form controls, tables, and responsive CSS layouts. AI tools assisted with visual design.',
 'YOUR ROLE',
-'This is my solo academic project. I created the portal and used AI tools to help with visual design; no human teammates contributed.',
+'This is my solo academic project. I created the pages, navigation, content structure, and shared stylesheet, and used AI assistance for visual design. No human teammates contributed.',
 'IMPLEMENTATION PROCESS',
-'I organized the portal around placement information and student tasks, then created separate pages for the main content areas.',
+'I split the portal into six linked HTML pages and applied a shared stylesheet for consistent branding and layout. I used native HTML elements for the registration form, recruiter and contact tables, schedule details, and media/map sections.',
 'FEATURES',
-'Company information, recruitment schedules, student registration, and college information.',
+'Home and college information pages; recruiter and role listings; a recruitment schedule with FAQs; a student registration form; placement-cell contact details; responsive layouts for smaller screens.',
 'FINAL OUTPUT',
-'A multi-page academic web portal project. No public repository or live demo is available yet.'
-].join('\n\n'),'Solo academic project with AI-assisted visual design.']
+'A responsive, multi-page front-end prototype demonstrating a college placement portal. The registration form has no connected backend, so it does not store or submit applications. Some institution and placement details are sample content.'
+].join('\n\n'),'Academic front-end project. No public repository or live demo is available yet.']
 };
 const modal=$('#modal');$$('[data-project]').forEach(b=>b.addEventListener('click',()=>{let p=data[b.dataset.project];$('#modalLabel').textContent=p[1];$('#modalTitle').textContent=p[0];$('#modalBody').textContent=p[2];$('#modalNote').textContent=p[3];$('#modalLink').hidden=b.dataset.project!=='phishguard';modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}));
 function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow=''}$$('[data-close]').forEach(x=>x.addEventListener('click',closeModal));addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
